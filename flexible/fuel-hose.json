@@ -1,0 +1,21 @@
+{
+  "name": "Fuel hose",
+  "hint": "Click the nipple on the tank, then the one on the carburettor.",
+  "wrong": "A fuel hose runs between two fuel nipples",
+  "also": [
+    "fuel line"
+  ],
+  "el": {
+    "name": "Σωληνάκι καυσίμου",
+    "hint": "Κάνε κλικ στο ρακόρ του ντεπόζιτου και μετά σε αυτό του καρμπιρατέρ."
+  },
+  "start": {
+    "sockets": [
+      "FuelNipple"
+    ]
+  },
+  "wires": [
+    47
+  ],
+  "thickness": 11
+}

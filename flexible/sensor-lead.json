@@ -1,0 +1,26 @@
+{
+  "name": "Ignition sensor lead",
+  "hint": "Click the sensor by the flywheel, then the small socket of the ignition box.",
+  "wrong": "This lead runs from the sensor by the flywheel to the ignition box",
+  "also": [
+    "hall sensor cable"
+  ],
+  "el": {
+    "name": "Καλώδιο αισθητήρα ανάφλεξης",
+    "hint": "Κάνε κλικ στον αισθητήρα δίπλα στο βολάν και μετά στη μικρή υποδοχή της ανάφλεξης."
+  },
+  "start": {
+    "sockets": [
+      "HallPort"
+    ],
+    "plug": "hall-plug.dat",
+    "sticks_out": 9
+  },
+  "wires": [
+    4,
+    0,
+    15
+  ],
+  "thickness": 2.6,
+  "pitch": 3.4
+}

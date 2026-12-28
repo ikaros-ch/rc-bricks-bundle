@@ -1,0 +1,28 @@
+{
+  "name": "Spark plug lead",
+  "hint": "Click the top of a spark plug, then an outlet of the ignition box.",
+  "wrong": "A spark plug lead runs from a spark plug to the ignition box",
+  "also": [
+    "ht lead"
+  ],
+  "el": {
+    "name": "Μπουζοκαλώδιο",
+    "hint": "Κάνε κλικ στην κορυφή του μπουζί και μετά σε έξοδο της ανάφλεξης."
+  },
+  "start": {
+    "sockets": [
+      "SparkPlugTop"
+    ],
+    "plug": "spark-cap.dat",
+    "sticks_out": 22
+  },
+  "end": {
+    "sockets": [
+      "SparkLead"
+    ]
+  },
+  "wires": [
+    4
+  ],
+  "thickness": 9
+}

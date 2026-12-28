@@ -1,0 +1,57 @@
+~*Mini petrol engines
+0
+-1
+0 toyan_fs_l200gc.dat
+1 TOYAN FS-L200GC Twin Four-Stroke Petrol Engine 7 cc
+2 4
+0 toyan_mount.dat
+1 Engine Mount for TOYAN FS-L200, 8 x 9 Studs with Technic Holes
+2 72
+0 toyan_mount_liftarm.dat
+1 Engine Mount for TOYAN FS-L200, 9 x 9 Studless for Liftarms
+2 72
+0 mini_tray_liftarm_5.dat
+1 Tray 9 x 5 for Liftarms, with Studs for Battery, Tank and Boxes
+2 72
+0 mini_tray_liftarm_7.dat
+1 Tray 9 x 7 for Liftarms, with Studs for Battery, Tank and Boxes
+2 72
+0 toyan_axle_adapter.dat
+1 Shaft Adapter M6 to LEGO Technic Axle
+2 72
+0 toyan_clutch.dat
+1 Centrifugal Clutch for TOYAN FS-L200
+2 72
+0 toyan_gearbox.dat
+1 Gearbox with Forward, Neutral, Reverse and Brake
+2 72
+0 toyan_gearbox_liftarm.dat
+1 Gearbox with Forward, Neutral, Reverse and Brake, Studless for Liftarms
+2 72
+0 mini_fuel_tank.dat
+1 Fuel Tank 3 x 4 for Model Engines
+2 72
+0 mini_spark_plug.dat
+1 Mini Spark Plug M6
+2 72
+0 mini_servo_liftarm.dat
+1 Steering Servo RC 12 V, 9 x 7 Studless for Liftarms
+2 72
+0 mini_ignition_cdi.dat
+1 Ignition Box (CDI) for Two Spark Plugs
+2 72
+0 mini_switch_start.dat
+1 Start Switch
+2 72
+0 mini_switch_ignition.dat
+1 Ignition Switch
+2 72
+0 mini_battery_lipo.dat
+1 Battery LiPo 11.1 V 4 x 8
+2 72
+0 toyan_muffler.dat
+1 Exhaust with Muffler for TOYAN FS-L200
+2 72
+0 toyan_air_filter.dat
+1 Air Filter for TOYAN FS-L200
+2 72

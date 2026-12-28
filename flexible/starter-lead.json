@@ -1,0 +1,32 @@
+{
+  "name": "Starter lead",
+  "hint": "Click the end of the starter motor, then a red socket on the start switch.",
+  "wrong": "A starter lead runs from the starter motor to a red socket",
+  "also": [
+    "starter cable"
+  ],
+  "el": {
+    "name": "Καλώδιο μίζας",
+    "hint": "Κάνε κλικ στην άκρη της μίζας και μετά σε κόκκινη υποδοχή του διακόπτη."
+  },
+  "start": {
+    "sockets": [
+      "StarterTabs"
+    ],
+    "plug": "tab-plug.dat",
+    "sticks_out": 3
+  },
+  "end": {
+    "sockets": [
+      "PowerJack"
+    ],
+    "plug": "t-plug.dat",
+    "sticks_out": 18
+  },
+  "wires": [
+    4,
+    0
+  ],
+  "thickness": 5,
+  "pitch": 6
+}

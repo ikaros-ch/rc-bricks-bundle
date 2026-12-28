@@ -1,0 +1,25 @@
+{
+  "name": "Power lead (T plugs)",
+  "hint": "Click a red socket on the battery or a switch, then the next one.",
+  "wrong": "A power lead runs between two red sockets",
+  "also": [
+    "t plug lead"
+  ],
+  "el": {
+    "name": "Καλώδιο ρεύματος",
+    "hint": "Κάνε κλικ σε μια κόκκινη υποδοχή της μπαταρίας ή ενός διακόπτη και μετά στην επόμενη."
+  },
+  "start": {
+    "sockets": [
+      "PowerJack"
+    ],
+    "plug": "t-plug.dat",
+    "sticks_out": 18
+  },
+  "wires": [
+    4,
+    0
+  ],
+  "thickness": 5,
+  "pitch": 6
+}
