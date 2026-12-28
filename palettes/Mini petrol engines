@@ -16,6 +16,12 @@
 0 mini_tray_liftarm_7.dat
 1 Tray 9 x 7 for Liftarms, with Studs for Battery, Tank and Boxes
 2 72
+0 mini_tray_liftarm_3.dat
+1 Tray 9 x 3 for Liftarms, with Studs for the Fuel Tank
+2 72
+0 mini_rack_liftarm.dat
+1 Rack 9 x 4 for Liftarms, Two Storeys: Battery below, Ignition Box and Switches above
+2 72
 0 toyan_axle_adapter.dat
 1 Shaft Adapter M6 to LEGO Technic Axle
 2 72

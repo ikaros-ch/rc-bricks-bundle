@@ -1,6 +1,6 @@
 # RC Bricks Bundle
 
-18 parts and 5 kinds of cable for building petrol RC cars in [BrickCraft](https://github.com/ikaros-ch/brickcraft): the
+20 parts and 5 kinds of cable for building petrol RC cars in [BrickCraft](https://github.com/ikaros-ch/brickcraft): the
 TOYAN FS-L200GC, a two-cylinder four-stroke petrol engine of 7 cc, with everything to run it in a car of bricks or liftarms.
 
 **[Download rc-bricks.brick](https://github.com/ikaros-ch/rc-bricks-bundle/releases/latest/download/rc-bricks.brick)**, then
@@ -23,7 +23,8 @@ Fan-made. Not made or endorsed by TOYAN or the LEGO Group. All parts were drawn 
 | Gearbox | Forward, neutral, reverse (12 : 1) and a brake; a Technic axle goes through it |
 | Gearbox, studless | The same one with liftarm sides, as wide as the studless mount |
 | Steering servo RC 12 V | 9 x 7 studless; a Technic axle goes into its shaft, two holes on each side carry the front hubs. Two power sockets, so that a lead can go on from it |
-| Trays 9 x 5 and 9 x 7 | Liftarm sides and studs on top, for the battery, tank and boxes on a studless frame |
+| Rack 9 x 4 | Two storeys for a studless frame: the battery below, the ignition box and both switches above. Half as long as the trays |
+| Trays 9 x 3, 9 x 5 and 9 x 7 | Liftarm sides and studs on top, on a studless frame. The fuel tank fits on the smallest |
 | Fuel tank, spark plug, ignition box, ignition switch, start switch, 11.1 V battery | What it needs to run |
 | Exhaust with muffler, air filter | |
 | Fuel hose, spark plug lead, power lead, starter lead, sensor lead | In the Flexible tool |
