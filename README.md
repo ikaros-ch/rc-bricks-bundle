@@ -9,6 +9,8 @@ engine and don't install it. The parts are in the palette *Mini petrol engines*,
 
 Fan-made. Not made or endorsed by TOYAN or the LEGO Group. All parts were drawn for BrickCraft; no files of the maker are in it.
 
+**New here? [How to connect the engine](GUIDE.md): a guide with a picture for every cable.**
+
 ## What is in it
 
 | Part | What it is for |
@@ -36,14 +38,7 @@ On a studless frame, two liftarms with 9 studs between them hold the studless mo
 pin holes in one line. [`examples/petrol-car-liftarm.io`](examples/petrol-car-liftarm.io) is such a car: front wheels that
 swivel, steered by the servo, and half of its weight on each axle. `examples/petrol-car.io` is one with studs.
 
-In a Realistic project it only starts with everything connected:
-
-- fuel hose: tank to carburettor
-- two spark plug leads: each spark plug to the ignition box
-- sensor lead: the sensor by the flywheel to the ignition box
-- power leads: battery to ignition switch to ignition box, and battery to start switch
-- starter lead: starter motor to start switch
-- the servo needs power too: ignition switch to servo to ignition box
+In a Realistic project it only starts with everything connected: [the guide](GUIDE.md) shows each cable in a picture.
 
 ## How exact it is
 
