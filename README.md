@@ -1,7 +1,11 @@
-# Mini petrol engines
+# RC Bricks Bundle
 
-A bundle for [BrickCraft](https://github.com/ikaros-ch/brickcraft): the TOYAN FS-L200GC, a two-cylinder four-stroke
-petrol engine of 7 cc, with everything to run it in a car of bricks. It needs BrickCraft 7.10.0 or later.
+18 parts and 5 kinds of cable for building petrol RC cars in [BrickCraft](https://github.com/ikaros-ch/brickcraft): the
+TOYAN FS-L200GC, a two-cylinder four-stroke petrol engine of 7 cc, with everything to run it in a car of bricks or liftarms.
+
+**[Download rc-bricks.brick](https://github.com/ikaros-ch/rc-bricks-bundle/releases/latest/download/rc-bricks.brick)**, then
+double-click it or drop it on BrickCraft's window. It needs **BrickCraft 7.10.0** or later: older versions can't run a petrol
+engine and don't install it. The parts are in the palette *Mini petrol engines*, the cables in the *Flexible* tool.
 
 Fan-made. Not made or endorsed by TOYAN or the LEGO Group. All parts were drawn for BrickCraft; no files of the maker are in it.
 

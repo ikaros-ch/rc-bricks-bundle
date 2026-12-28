@@ -1,9 +1,10 @@
 {
   "format": 1,
-  "id": "mini-engines",
-  "name": "Mini petrol engines",
+  "id": "rc-bricks",
+  "name": "RC bricks",
   "version": "1.0.0",
   "author": "ikaros-ch",
+  "page": "https://github.com/ikaros-ch/rc-bricks-bundle",
   "about": "The TOYAN FS-L200GC two-cylinder four-stroke petrol engine with everything to run it in a car: engine mounts for bricks and for liftarms, shaft adapter to a Technic axle, clutch, gearbox, steering servo, tank, ignition, starter switch, battery, exhaust and cables. Fan-made; not made or endorsed by TOYAN.",
   "brickcraft": "7.10.0"
 }
