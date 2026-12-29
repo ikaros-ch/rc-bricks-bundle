@@ -6,7 +6,7 @@ run them in a car of bricks or liftarms.
 
 **[Download rc-bricks.brick](https://github.com/ikaros-ch/rc-bricks-bundle/releases/latest/download/rc-bricks.brick)**, then
 double-click it or drop it on BrickCraft's window. It needs **BrickCraft 7.10.0** or later: older versions can't run a petrol
-engine and don't install it. From BrickCraft 7.12.0 the disc brakes work, the V8 sounds like one, and the clutch suits both
+engine and don't install it. From BrickCraft 7.13.0 the disc brakes work, the V8 sounds like one, and the clutch suits both
 engines. The parts are in the palette *Mini petrol engines*, the cables in the *Flexible* tool.
 
 Fan-made. Not made or endorsed by TOYAN or the LEGO Group. All parts were drawn for BrickCraft; no files of the maker are in it.
