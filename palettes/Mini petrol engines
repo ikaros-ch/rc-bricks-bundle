@@ -26,13 +26,10 @@
 1 Shaft Adapter M6 to LEGO Technic Axle
 2 72
 0 toyan_clutch.dat
-1 Centrifugal Clutch for TOYAN FS-L200
+1 Centrifugal Clutch for TOYAN Engines
 2 72
 0 toyan_gearbox.dat
 1 Gearbox with Forward, Neutral, Reverse and Brake
-2 72
-0 toyan_gearbox_liftarm.dat
-1 Gearbox with Forward, Neutral, Reverse and Brake, Studless for Liftarms
 2 72
 0 mini_fuel_tank.dat
 1 Fuel Tank 3 x 4 for Model Engines
@@ -40,11 +37,23 @@
 0 mini_spark_plug.dat
 1 Mini Spark Plug M6
 2 72
-0 mini_servo_liftarm.dat
-1 Steering Servo RC 12 V, 9 x 7 Studless for Liftarms
+0 mini_servo_liftarm_5.dat
+1 Steering Servo RC 12 V, 5 x 5 Studless with Pin Holes on Five Sides
+2 72
+0 toyan_gearbox_liftarm_3.dat
+1 Gearbox with Forward, Neutral, Reverse and Brake, 3 x 3 Studless with Pin Holes on Four Sides
+2 72
+0 mini_brake_disc.dat
+1 Brake Disc 38 mm with Axle Hole
+2 72
+0 mini_brake_caliper.dat
+1 Brake Caliper for Liftarms, with 2 Pin Holes
+2 72
+0 mini_steering_hub_brake.dat
+1 Steering Hub with Brake Caliper
 2 72
 0 mini_ignition_cdi.dat
-1 Ignition Box (CDI) for Two Spark Plugs
+1 Ignition Box (CDI) for Petrol Engines
 2 72
 0 mini_switch_start.dat
 1 Start Switch
@@ -60,4 +69,13 @@
 2 72
 0 toyan_air_filter.dat
 1 Air Filter for TOYAN FS-L200
+2 72
+0 toyan_fs_v800g.dat
+1 TOYAN FS-V800G V8 Four-Stroke Petrol Engine 28 cc
+2 4
+0 toyan_mount_v8.dat
+1 Engine Mount for TOYAN FS-V800, 9 x 13 with Pin Holes on Four Sides
+2 72
+0 mini_radiator.dat
+1 Radiator with Water, 7 x 5 with Pin Holes, for Water-Cooled Engines
 2 72

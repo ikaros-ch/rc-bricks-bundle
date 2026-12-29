@@ -7,6 +7,7 @@ from the [example car](examples/petrol-car-liftarm.io): everything in it is alre
 - [2. Lay a cable](#2-lay-a-cable)
 - [3. The nine cables, one by one](#3-the-nine-cables-one-by-one)
 - [4. Start it](#4-start-it)
+- [5. The V8](#5-the-v8)
 
 ## 1. Put the parts together
 
@@ -97,3 +98,20 @@ ignition box.
 | A spark plug is missing or gets no spark | Both spark plugs, cables 2 and 3, and the power: cables 5, 6 and 7 |
 | The ignition box does not know when to fire | Cable 4 |
 | The starter motor has no power | Cables 8 and 9 |
+
+## 5. The V8
+
+![A car with the V8, everything connected](guide/v8-car.png)
+
+It uses the same clutch, gearbox, tank, battery, ignition box and switches. It needs its own mount and a **radiator**. The
+[example car](examples/v8-car-liftarm.io) has everything connected.
+
+| Cable or hose | From | To |
+|---|---|---|
+| Fuel hose | Fuel tank | Brass nipple of the carburettor, below the air filter |
+| Spark plug lead (only one) | The middle of the orange distributor cap | Ignition box |
+| Water hose, twice | A nipple on the radiator | The front nipple on each side of the engine |
+| Power leads | The same as cables 5, 6, 7 and 8 above | |
+| Starter lead | The two pins on top of the starter motor, behind the carburettor | Start switch |
+
+There is no sensor lead: the V8's distributor does that job.

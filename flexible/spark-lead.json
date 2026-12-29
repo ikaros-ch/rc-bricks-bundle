@@ -1,6 +1,6 @@
 {
   "name": "Spark plug lead",
-  "hint": "Click the top of a spark plug, then an outlet of the ignition box.",
+  "hint": "Click the top of a spark plug, or of the middle of a V8 distributor, then an outlet of the ignition box.",
   "wrong": "A spark plug lead runs from a spark plug to the ignition box",
   "also": [
     "ht lead"

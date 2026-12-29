@@ -1,0 +1,22 @@
+{
+  "name": "Water hose",
+  "hint": "Click a nipple on the radiator, then a front one on the side of the engine.",
+  "wrong": "A water hose runs between two water nipples",
+  "also": [
+    "coolant hose",
+    "radiator hose"
+  ],
+  "el": {
+    "name": "Σωλήνας νερού",
+    "hint": "Κάνε κλικ σε ένα ρακόρ του ψυγείου και μετά σε ένα μπροστινό στο πλάι του κινητήρα."
+  },
+  "start": {
+    "sockets": [
+      "WaterNipple"
+    ]
+  },
+  "wires": [
+    0
+  ],
+  "thickness": 12
+}
