@@ -19,7 +19,8 @@ Fan-made. Not made or endorsed by TOYAN or the LEGO Group. All parts were drawn 
 |---|---|
 | TOYAN FS-L200GC engine | Its flywheel, belts, belt wheels, fan, starter pulley and throttle arm move. The cover takes the colour you choose: red, black, blue and silver are the real ones |
 | TOYAN FS-V800G V8 | Water-cooled. Its flywheel, belts, five belt wheels, starter gears, distributor and throttle arm move. The eight spark plugs and their leads are already on it |
-| Engine mount for the V8, 9 x 13 | For liftarms, with pin holes to the side and upright ones in turn |
+| Engine mount for the V8, 9 x 13, two high | A studless frame for liftarms with 66 pin holes: to the side, upright and at the ends |
+| Gearbox, 9 x 3 studless | As wide as the engine mounts and in line with their holes: one straight liftarm holds both |
 | Radiator, 7 x 5 | The V8's cooling water, with pin holes on three sides |
 | Engine mount, 8 x 9 studs | Studs on top, tubes below, seven Technic holes in each side |
 | Engine mount, 9 x 9 studless | For liftarms: pin holes to the side at the height of the drive axle, and upright ones between them |
@@ -43,7 +44,7 @@ Fan-made. Not made or endorsed by TOYAN or the LEGO Group. All parts were drawn 
 3. In Play, press **E** (or press in the left stick) to start the engine. Then drive as with any car.
 
 On a studless frame, two liftarms with 9 studs between them hold the studless mounts, the rack and the trays, all with their
-pin holes in one line. The gearbox and the servo are narrower: beams between them and the frame fill the rest. [`examples/petrol-car-liftarm.io`](examples/petrol-car-liftarm.io) is such a car: front wheels that
+pin holes in one line. The 9 x 3 gearbox pins straight onto them too. The 3 x 3 gearbox and the servo are narrower: beams between them and the frame fill the rest. [`examples/petrol-car-liftarm.io`](examples/petrol-car-liftarm.io) is such a car: front wheels that
 swivel, steered by the servo, disc brakes on all four, and half of its weight on each axle.
 [`examples/v8-car-liftarm.io`](examples/v8-car-liftarm.io) is the same with the V8. `examples/petrol-car.io` is one with studs.
 

@@ -43,6 +43,9 @@
 0 toyan_gearbox_liftarm_3.dat
 1 Gearbox with Forward, Neutral, Reverse and Brake, 3 x 3 Studless with Pin Holes on Four Sides
 2 72
+0 toyan_gearbox_liftarm_9.dat
+1 Gearbox with Forward, Neutral, Reverse and Brake, 9 x 3 Studless, in Line with the Engine Mounts
+2 72
 0 mini_brake_disc.dat
 1 Brake Disc 38 mm with Axle Hole
 2 72
@@ -74,7 +77,7 @@
 1 TOYAN FS-V800G V8 Four-Stroke Petrol Engine 28 cc
 2 4
 0 toyan_mount_v8.dat
-1 Engine Mount for TOYAN FS-V800, 9 x 13 with Pin Holes on Four Sides
+1 Engine Mount for TOYAN FS-V800, 9 x 13 Studless Frame, Two High, with Pin Holes on All Sides
 2 72
 0 mini_radiator.dat
 1 Radiator with Water, 7 x 5 with Pin Holes, for Water-Cooled Engines
